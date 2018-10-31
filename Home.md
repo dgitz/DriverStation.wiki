@@ -13,6 +13,6 @@ Welcome to the DriverStation wiki!
   > sudo apt-get install libgstreamer1.0-0 gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-plugins-ugly gstreamer1.0-libav gstreamer1.0-doc gstreamer1.0-tools libgstreamer-plugins-base1.0-dev libgstreamer-plugins-good1.0-dev
   > sudo cp /usr/lib/x86_64-linux-gnu/gstreamer-1.0/include/gst/gstconfig.h /usr/include/gstreamer-1.0/gst/
 1. Install Opencv
-  > Follow: http://www.codebind.com/cpp-tutorial/install-opencv-ubuntu-cpp/
+  > Follow: https://docs.opencv.org/2.4/doc/tutorials/introduction/linux_install/linux_install.html?highlight=installation
   > sudo apt-get install libopencv-dev
   
